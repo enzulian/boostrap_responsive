@@ -1,0 +1,51 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: #4b5563;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  float: left;
+  color: white;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.7);
+  color: white;
+  padding: 1rem;
+  z-index: 1000; /* Se asegura de estar por encima del h1 */
+}
+
+h1 {
+  text-align: center;
+  color: black;
+}
+
+/* Contenedor */
+.hero {
+  text-align: center;
+}
+
+/* Texto */
+h2 {
+  font-size: 2rem;
+  letter-spacing: 1px;
+  transition: opacity 0.6s ease-in-out;
+  opacity: 1;
+}
+
+/* Efecto de desvanecido */
+.fade-out {
+  opacity: 0;
+}
+
+.container.text-center {
+  clear: both;
+  background-color: rgba(238, 238, 238, 0.918);
+}
+
+.d-flex {
+  position: relative;
+  float: left;
+}
